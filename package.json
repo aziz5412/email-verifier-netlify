@@ -1,0 +1,14 @@
+{
+  "name": "email-verifier-netlify",
+  "version": "1.0.0",
+  "description": "Email verification API for Google Sheets",
+  "main": "index.js",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'No build needed'"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
